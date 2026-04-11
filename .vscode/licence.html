@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Seller Licence Verification</title>
+
+<style>
+
+/* Background Image */
+body{
+font-family:Arial;
+background-image:url("https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRyTYvDKjQ2e6MFIucTxBAQCPFLyADkisBExw&s");
+background-position:center;
+margin:0;
+padding:0;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+}
+
+/* Transparent Box */
+.container{
+background:rgba(255,255,255,0.9);
+padding:30px;
+border-radius:12px;
+box-shadow:0 0 15px rgba(0,0,0,0.3);
+width:420px;
+}
+
+/* Title */
+h2{
+text-align:center;
+color:#0a4fa3;
+}
+
+/* Table */
+table{
+width:100%;
+}
+
+td{
+padding:8px;
+font-weight:bold;
+}
+
+/* Input */
+input, select{
+width:100%;
+padding:8px;
+border-radius:5px;
+border:1px solid #ccc;
+}
+
+/* Button */
+button{
+width:100%;
+padding:10px;
+margin-top:10px;
+background:#0a4fa3;
+color:white;
+border:none;
+border-radius:5px;
+cursor:pointer;
+}
+
+button:hover{
+background:#083b7a;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Seller Licence Verification</h2>
+
+<table>
+
+<tr>
+<td>Seller Name</td>
+<td><input type="text" placeholder="Enter Name"></td>
+</tr>
+
+<tr>
+<td>Email</td>
+<td><input type="email" placeholder="Enter Email"></td>
+</tr>
+
+<tr>
+<td>Licence Number</td>
+<td><input type="text" placeholder="Enter Licence Number"></td>
+</tr>
+
+<tr>
+<td>Business Type</td>
+<td>
+<select>
+
+
+<option>Manufacturer</option>
+</select>
+</td>
+</tr>
+
+<tr>
+<td>Upload Licence</td>
+<td><input type="file"></td>
+</tr>
+
+</table>
+
+<button>Submit Verification</button>
+
+</div>
+
+</body>
+</html>

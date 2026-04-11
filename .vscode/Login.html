@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Login - Buyer & Seller</title>
+
+<style>
+
+body{
+font-family:Arial;
+
+background-image:url("https://images.unsplash.com/photo-1553095066-5014bc7b7f2d?fm=jpg&q=60&w=3000&auto=format&fit=crop");
+background-size:cover;
+background-position:center;
+display:flex;
+justify-content:center;
+align-items:center;
+height:100vh;
+margin:0;
+}
+
+/* Transparent Glass Container */
+.container{
+background: rgba(255,255,255,0.25);
+padding:35px;
+width:350px;
+border-radius:15px;
+box-shadow:0 8px 32px rgba(0,0,0,0.3);
+text-align:center;
+backdrop-filter: blur(10px);
+border:1px solid rgba(255,255,255,0.3);
+}
+
+h2{
+color:#0a4fa3;
+}
+
+/* Tabs */
+.tabs{
+display:flex;
+margin-bottom:20px;
+}
+
+.tabs button{
+flex:1;
+padding:10px;
+border:none;
+cursor:pointer;
+background:rgba(255,255,255,0.5);
+font-weight:bold;
+border-radius:5px;
+margin:2px;
+}
+
+.tabs button.active{
+background:#0a4fa3;
+color:white;
+}
+
+/* Input */
+input{
+width:100%;
+padding:10px;
+margin:10px 0;
+border:1px solid rgba(255,255,255,0.6);
+border-radius:5px;
+background:rgba(255,255,255,0.6);
+}
+
+/* Button */
+button{
+background:#0a4fa3;
+color:white;
+border:none;
+padding:10px;
+width:100%;
+border-radius:5px;
+cursor:pointer;
+font-weight:bold;
+}
+
+button:hover{
+background:#083b7a;
+}
+
+</style>
+
+<script>
+
+/* Switch tabs */
+function showTab(type){
+
+document.getElementById("buyer").style.display="none";
+document.getElementById("seller").style.display="none";
+
+document.getElementById("btnBuyer").classList.remove("active");
+document.getElementById("btnSeller").classList.remove("active");
+
+document.getElementById(type).style.display="block";
+document.getElementById("btn"+type.charAt(0).toUpperCase()+type.slice(1)).classList.add("active");
+
+}
+
+/* Seller login redirect */
+function sellerLogin(){
+window.location.href="seller_verification.html";
+}
+
+</script>
+
+</head>
+
+<body>
+
+<div class="container">
+
+<h2>Login</h2>
+
+<div class="tabs">
+
+<button id="btnBuyer" class="active" onclick="showTab('buyer')">
+Buyer
+</button>
+
+<button id="btnSeller" onclick="showTab('seller')">
+Seller
+</button>
+
+</div>
+
+
+<!-- Buyer Login -->
+<div id="buyer">
+
+<input type="email" placeholder="Buyer Email">
+
+<input type="password" placeholder="Password">
+
+<button>
+Login as Buyer
+</button>
+
+</div>
+
+
+
+<!-- Seller Login -->
+<div id="seller" style="display:none">
+
+<input type="email" placeholder="Seller Email">
+
+<input type="password" placeholder="Password">
+
+<button onclick="sellerLogin()">
+Login as Seller
+</button>
+
+</div>
+
+</div>
+
+</body>
+</html>
